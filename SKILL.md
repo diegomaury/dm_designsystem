@@ -141,6 +141,7 @@ Si se invoca sin instrucciones específicas, preguntar al usuario qué quiere co
 | `Substack Banners.html` | 1080×1080 · quotes carousel |
 | `Social Banners.html` | Multi-formato LinkedIn/Twitter/FB/Square |
 | `Footer.html` | Web footer · oscuro y claro |
+| `Social Headers.html` | LinkedIn 1584×396 · Facebook 1640×624 · Substack (cabecera, email, wordmark) |
 | `Fondo Perfil.html` / `Fondos Perfil.html` | 800×800 · fondo de perfil |
 | `Foto de Perfil.html` | 800×800 · isotipo + headshot |
 | `poster.html` | 1080×1080 · poster editorial |

@@ -175,6 +175,7 @@ Tras la limpieza de 2026-09 (ver `decisions.md` y `archive/README.md`), el núcl
 | `Deck.html` | 1280×720 · 8 slides | vigente |
 | `Footer.html` | Web footer · oscuro y claro | vigente |
 | `poster.html` | 1080×1080 · poster editorial | vigente |
+| `Social Headers.html` | LinkedIn/Facebook/Substack · 5 formatos · 2 variantes | vigente |
 
 **Las piezas descargables de v2.0–v2.1 (LinkedIn, Facebook, fondos de perfil, tarjeta, animación, Substack, banners sociales) y la documentación HTML de esa misma era (Manual de Marca v2.0, Logo Specs, Sistema Tipográfico, Guía de Uso, Inventario de Assets, Isotipo Dark Light, y las preview cards `preview/v2-*`) se retiraron el 2026-09-11: quedaban construidas contra la paleta pre-v2.2 (`#2A1F3D` / `#9A8CB0` / `#8B7C9E`, no pasa AA) y sin `@import` real de los tokens.** Se archivaron en `archive/piezas/` y `archive/docs/preview-v2/` (ver `archive/README.md`). Se rehacen desde cero contra v2.3, en el orden documentado en `cleanup-runbook.md` — hasta entonces no hay assets de canal publicados para LinkedIn, Substack, tarjeta, one-pager, CV ni firma de correo v2.
 

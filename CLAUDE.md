@@ -25,7 +25,7 @@ No hay build/test suite de JS: el repo es CSS + HTML estático + un script Node 
 
 `styles.css` es el entry point canónico: hace `@import` de `v2-tokens.css` (color + tipografía) y de `v2-dimensions.css` (espaciado, escalas tipográficas por superficie, radios, área táctil). Toda pieza nueva debe consumir estos dos archivos por `@import` real — nunca copiar valores a mano en un `:root` local, salvo el caso documentado abajo.
 
-`consumer-example.html` es el único archivo del repo que demuestra el patrón de consumo correcto (`@import` sin `:root` local). Las piezas de formato fijo que se abren por doble clic (Deck, Footer, poster) conservan un `:root` local pero con un sello obligatorio en la primera línea: `/* estado: ... */` + `/* snapshot vX.Y — AAAA-MM-DD */`.
+`consumer-example.html` es el único archivo del repo que demuestra el patrón de consumo correcto (`@import` sin `:root` local). Las piezas de formato fijo que se abren por doble clic (Deck, Footer, poster, Social Headers) conservan un `:root` local pero con un sello obligatorio en la primera línea: `/* estado: ... */` + `/* snapshot vX.Y — AAAA-MM-DD */`.
 
 ### El chequeo de adherencia es la especificación ejecutable
 
