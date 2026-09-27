@@ -28,7 +28,6 @@ export const TYPE_SCALES = {
 // Qué escala aplica a cada archivo. Un archivo sin entrada usa 'document'.
 export const SURFACE_MAP = {
   'Deck.html':        'deck',
-  'Quote Cards.html': 'social',
   'poster.html':      'poster',
   'Footer.html':      'document',
   // Superficies de lectura del propio sistema. No son piezas de marca: su

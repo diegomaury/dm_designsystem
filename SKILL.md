@@ -139,7 +139,6 @@ Si se invoca sin instrucciones específicas, preguntar al usuario qué quiere co
 | `Portada Facebook.html` | 851×315 · 3 variantes |
 | `Firma Substack.html` | 1344×256 banner |
 | `Substack Banners.html` | 1080×1080 · quotes carousel |
-| `Quote Cards.html` | 1080×1080 · 10 quotes |
 | `Social Banners.html` | Multi-formato LinkedIn/Twitter/FB/Square |
 | `Footer.html` | Web footer · oscuro y claro |
 | `Fondo Perfil.html` / `Fondos Perfil.html` | 800×800 · fondo de perfil |

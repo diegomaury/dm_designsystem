@@ -139,3 +139,9 @@ Con el portfolio archivado, `v2-tokens.css` se queda con **cero consumidores** y
 2. **Ningún color nuevo en hover:** `.border-control:hover` reusa `var(--ember)` — el sistema sigue con un solo acento (ver D-V1).
 3. **Consumo:** `.border-control { border: 1px solid var(--border-control); }` en `v2-tokens.css`, junto a `.border-default`.
 4. **Chequeo de adherencia:** hasta que un consumidor real use el token (sitio o pieza), `.tools/ds-adherence-check.mjs --strict` marca R7 (token sin consumidor) — esperado, no se silencia con una excepción; el hallazgo cierra solo cuando el consumidor existe.
+
+---
+
+## Retiro de Quote Cards.html (Diego · 2026-09-27)
+
+**Decisión:** se elimina `Quote Cards.html` (carousel interactivo 1080×1080, v2.1) del repo canónico, a pedido de Diego. Se retiran sus referencias en `README.md` (tabla "Piezas vivas"), `SKILL.md`, `CLAUDE.md` (lista de piezas de formato fijo con `:root` local), `.tools/ds-dimension-check.mjs` (`SURFACE_MAP`) y `_adherence-exceptions.json` (excepción R1 aprobada 2026-09-16, D-J, sobre los `rgba(42,31,61,.NN)` de `.s-light`). Las menciones históricas de esta pieza en el propio `decisions.md` (D-H, verificación Fase 1, changelog v2.1/v2.4) se conservan sin editar: son registro de lo que pasó, no la lista viva de piezas.
