@@ -81,7 +81,7 @@ body { background: var(--bg); font-family: var(--sans); color: var(--t1); paddin
     <table id="firma-dark" class="surface-signature" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:'Plus Jakarta Sans',system-ui,sans-serif;">
       <tbody>
         <tr>
-          <td valign="middle" style="padding:0 16px 0 0;"><img src="https://cdn.jsdelivr.net/gh/diegomaury/dm_designsystem@main/assets/logo-pack/png/isotipo-dark-600px.png" width="83" height="83" alt="Diego Maury" style="display:block;"></td>
+          <td valign="middle" style="padding:0 16px 0 0;"><img src="https://cdn.jsdelivr.net/gh/diegomaury/dm_designsystem@a0637ec00fd992cadd7f27ac68cde916e59d11d0/assets/logo-pack/png/isotipo-dark-600px.png" width="83" height="83" alt="Diego Maury" style="display:block;"></td>
           <td valign="middle" style="padding:0 16px 0 0;"><div style="width:1px;height:83px;background:#6A291B;"></div></td>
           <td valign="top" style="padding:0;">
             <div style="font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.04em;color:#FAF8FC;padding-bottom:4px;">Diego Maury</div>
@@ -107,7 +107,7 @@ body { background: var(--bg); font-family: var(--sans); color: var(--t1); paddin
     <table id="firma-light" class="surface-signature" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:'Plus Jakarta Sans',system-ui,sans-serif;">
       <tbody>
         <tr>
-          <td valign="middle" style="padding:0 16px 0 0;"><img src="https://cdn.jsdelivr.net/gh/diegomaury/dm_designsystem@main/assets/logo-pack/png/isotipo-light-600px.png" width="83" height="83" alt="Diego Maury" style="display:block;"></td>
+          <td valign="middle" style="padding:0 16px 0 0;"><img src="https://cdn.jsdelivr.net/gh/diegomaury/dm_designsystem@a0637ec00fd992cadd7f27ac68cde916e59d11d0/assets/logo-pack/png/isotipo-light-600px.png" width="83" height="83" alt="Diego Maury" style="display:block;"></td>
           <td valign="middle" style="padding:0 16px 0 0;"><div style="width:1px;height:83px;background:#E4DAEE;"></div></td>
           <td valign="top" style="padding:0;">
             <div style="font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.04em;color:#0A0612;padding-bottom:4px;">Diego Maury</div>
@@ -135,7 +135,7 @@ body { background: var(--bg); font-family: var(--sans); color: var(--t1); paddin
     <div class="label">Nota de contrato</div>
     <p>Las dos tablas llevan <code>class="surface-signature"</code> y valores literales, no <code>var()</code>: los clientes de correo no resuelven variables CSS. Es la misma excepción de R1 ya registrada en <code>_adherence-exceptions.json</code> para el hex crudo de esta superficie.</p>
     <p>Contenido alineado a la firma vigente en Zoho Mail: sin teléfono, enlaces a diegomaury.mx · LinkedIn · Substack en una sola línea, y el cierre "Hagamos que las cosas pasen" como único acento Ember — sin la barra degradada morado→azul→ember de la versión de Zoho, que viola la regla de un solo acento vivo sin gradientes.</p>
-    <p>El isotipo apunta a un PNG público en <code>cdn.jsdelivr.net</code> (no a <code>assets/isotipo-*.svg</code> local): al copiar/pegar la tabla en Zoho, una ruta relativa a un archivo del repo no resuelve — el cliente de correo no tiene acceso al sistema de archivos local. PNG en vez de SVG porque el soporte de SVG en clientes de correo (Outlook en particular) es pobre o nulo.</p>
+    <p>El isotipo apunta a un PNG público en <code>cdn.jsdelivr.net</code> (no a <code>assets/isotipo-*.svg</code> local): al copiar/pegar la tabla en Zoho, una ruta relativa a un archivo del repo no resuelve — el cliente de correo no tiene acceso al sistema de archivos local. PNG en vez de SVG porque el soporte de SVG en clientes de correo (Outlook en particular) es pobre o nulo. La URL va fijada a un commit (<code>@a0637ec…</code>), no a <code>@main</code>: una firma ya pegada en Zoho no se re-pega, así que no debe cambiar si <code>main</code> mueve o renombra el PNG. Si el isotipo cambia, se actualiza el commit aquí y se vuelve a pegar la firma.</p>
   </div>
 </div>
 
