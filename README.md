@@ -57,7 +57,7 @@ Todo documento del sistema declara su estado en la primera línea:
 
 **Texto sobre Ember:** siempre tinta `#0A0612` (`--bg`), contraste 6.53:1. Nunca blanco (`#fff` sobre `#FF5C39` = 3.07:1, no pasa AA). No existe un segundo valor de naranja en el sistema.
 
-**Borde de control (D-B · 2026-09-15):** `--border` da 1.86:1 sobre `--bg` y 1.34:1 sobre `--bg-2` — no sirve de contorno para un control interactivo (necesita 3:1). Ese rol lo cubre `--border-control` (`#B06A4E`, 4.71:1 / 3.40:1). `--border` se queda para filetes y separadores; no se reemplaza globalmente. El hover de un control con `--border-control` reusa `var(--ember)`, sin añadir un color nuevo. Detalle y candidatos descartados: `decisions.md` D-B.
+**Borde de control (D-B · 2026-09-15):** `--border` da 1.86:1 sobre `--bg` y 1.69:1 sobre `--bg-2` — no sirve de contorno para un control interactivo (necesita 3:1). Ese rol lo cubre `--border-control` (`#B06A4E`, 4.79:1 / 4.35:1). `--border` se queda para filetes y separadores; no se reemplaza globalmente. El hover de un control con `--border-control` reusa `var(--ember)`, sin añadir un color nuevo. Detalle y candidatos descartados: `decisions.md` D-B.
 
 ---
 
@@ -264,7 +264,8 @@ este repo **y** sobre las copias.
 ## Changelog
 
 ### v2.5 — Septiembre 2026 (en curso)
-- **`--border-control` (D-B · 2026-09-15):** token nuevo, `#B06A4E` — único de tres candidatos evaluados que pasa 3:1 sobre `--bg` (4.71:1) y sobre `--bg-2` (3.40:1). Cubre el contorno de elementos accionables; `--border` (1.86:1 / 1.34:1) se queda para filetes y separadores, sin cambiar. Hover reusa `--ember`, sin color nuevo. Consumo: `.border-control` en `v2-tokens.css`. Detalle y candidatos descartados: `decisions.md` D-B.
+- **`--border-control` (D-B · 2026-09-15):** token nuevo, `#B06A4E` — elegido entre tres candidatos evaluados; pasa 3:1 sobre `--bg` (4.79:1) y sobre `--bg-2` (4.35:1). Cubre el contorno de elementos accionables; `--border` (1.86:1 / 1.69:1) se queda para filetes y separadores, sin cambiar. Hover reusa `--ember`, sin color nuevo. Consumo: `.border-control` en `v2-tokens.css`. Detalle y candidatos descartados: `decisions.md` D-B.
+- **Corrección de contrastes (2026-11-28):** cifras recalculadas con la fórmula de contraste WCAG 2. Tinta sobre Ember es 6.53:1 (algunos documentos decían 12.2:1); `--border-control` sobre `--bg-2` es 4.35:1 (decía 3.40:1); `--border` sobre `--bg-2` es 1.69:1 (decía 1.34:1). En D-B, `#A55B40` también pasa 3:1 en los dos fondos; la elección de `#B06A4E` no cambia. Detalle en `decisions.md` D-B.
 - **`--border-control` con consumidor real, excepción R7 cerrada (2026-09-16):** consumidor es `diegomaury.mx` (repo `newlandingpage`), PR 2 de la remediación de auditoría del design system, commit `7950df8` — seis piezas (`.btn-ghost`, toggle de idioma, `.chip`, `.events-cat-chip`, `.events-view-btn`, `.showcase-card`, tarjetas de caso; ver tabla de excepciones). Trazable a ese commit si el token vuelve a aparecer huérfano en una corrida de R7.
 
 ### v2.4 — Septiembre 2026 (limpieza)
@@ -282,7 +283,7 @@ este repo **y** sobre las copias.
 
 ### v2.3 — Septiembre 2026
 - **D-A:** regla 1 reescrita — Ember = señalización estructural (eyebrow/label + CTA). Sale de cifras, bullets, puntos de rol y palabras sueltas de titular.
-- **D-P3:** texto sobre Ember = tinta `#0A0612` (12.2:1). No hay segundo naranja.
+- **D-P3:** texto sobre Ember = tinta `#0A0612` (6.53:1). No hay segundo naranja.
 - **D-C:** peso 300 arriba de 48px, 700 en el resto. El 800 se elimina (faux bold).
 - **D-D:** el cinturón de logos deja de ser marquesina animada — rejilla estática, sin máscaras en gradiente.
 - **Tokens:** `--bg-stage` (`#06030F`) tokenizado; alias de modo claro `--bg-light`/`--t1-light`/`--t2-light`/`--border-light` agregados como deprecados (retiro en v3.0).

@@ -21,7 +21,7 @@ Qué dice la decisión:
 1. La excepción del 2026-07-02 que introdujo el Azul Medianoche (`#2F6FE0` / `#457FE3`) **se retiró el 2026-07-09**. `--accent-secondary` y `--accent-secondary-text` quedaron re-aliasados a `var(--ember)`: un solo acento.
 2. Para resolver el contraste del texto sobre el acento se introdujo un **segundo naranja** `--ember-cta: #BF452B`, justificado como "ember oscurecido: cumple AA 4.5:1 con texto blanco en botones".
 
-**Estado actual del contrato (contradicción abierta, H1 de la auditoría):** el README v2.3 (2026-09-10) declara el Azul Medianoche **vigente** en su tabla de excepciones (scope `index.html` + S2–S7) y declara que **no existe un segundo naranja** — la regla D-P3 resuelve el contraste con tinta `#0A0612` sobre Ember (12.2:1), no con un ember oscurecido. Las dos decisiones están fechadas y firmadas y ninguna cita a la otra.
+**Estado actual del contrato (contradicción abierta, H1 de la auditoría):** el README v2.3 (2026-09-10) declara el Azul Medianoche **vigente** en su tabla de excepciones (scope `index.html` + S2–S7) y declara que **no existe un segundo naranja** — la regla D-P3 resuelve el contraste con tinta `#0A0612` sobre Ember (12.2:1; cifra correcta 6.53:1, corregido 2026-11-28), no con un ember oscurecido. Las dos decisiones están fechadas y firmadas y ninguna cita a la otra.
 
 ### Resolución — D-V1 cerrada (Diego · 2026-09-10)
 
@@ -33,7 +33,7 @@ Qué implica, concretamente:
 2. La fila del Azul Medianoche sale de la tabla de excepciones del README y pasa al changelog v2.4 como token retirado.
 3. Las dos entradas salen de la lista de tokens públicos de `_adherence.oxlintrc.json` (`:59-60` y `:93-94`), lo que además cierra el hallazgo del metadato mal clasificado (`--accent-secondary-text` estaba como `font` siendo un color).
 4. `design_handoff_azul_medianoche/` se archiva como registro del handoff que sí se hizo.
-5. `--ember-cta: #BF452B` se retira igual: D-P3 resuelve el contraste con tinta `#0A0612` sobre Ember (12.2:1), sin añadir color.
+5. `--ember-cta: #BF452B` se retira igual: D-P3 resuelve el contraste con tinta `#0A0612` sobre Ember (6.53:1; corregido 2026-11-28, antes decía 12.2:1), sin añadir color.
 
 **El sistema queda con un solo acento.** Donde el sitio usaba azul para diferenciar las secciones de método, la separación la hacen los neutros que ya existen (`--border`, `--t3`, `--t1`) más la regla D-A, que saca Ember de esas secciones y lo reserva al eyebrow y al CTA. No entra ningún color nuevo en su lugar.
 
@@ -121,17 +121,19 @@ Con el portfolio archivado, `v2-tokens.css` se queda con **cero consumidores** y
 
 ## D-B · Borde de control (Diego · 2026-09-15)
 
-**Problema:** `--border` (`#6A291B`) es un filete de separación, no un contorno de control — da 1.86:1 sobre `--bg` y 1.34:1 sobre `--bg-2`. Un contorno de control interactivo (botón fantasma, chip, toggle, tarjeta con rol de botón) necesita 3:1 en ambos fondos del sistema y `--border` no llega.
+**Problema:** `--border` (`#6A291B`) es un filete de separación, no un contorno de control — da 1.86:1 sobre `--bg` y 1.69:1 sobre `--bg-2` (corregido 2026-11-28, antes decía 1.34:1). Un contorno de control interactivo (botón fantasma, chip, toggle, tarjeta con rol de botón) necesita 3:1 en ambos fondos del sistema y `--border` no llega.
 
 **Candidatos evaluados**, contraste contra los dos fondos:
 
 | Candidato | Sobre `--bg` (#0A0612) | Sobre `--bg-2` (#1A1128) | Resultado |
 | --- | --- | --- | --- |
-| `#8F4A33` | 3.12:1 | 2.25:1 | Falla en `--bg-2` |
-| `#A55B40` | 4.05:1 | 2.92:1 | Falla en `--bg-2` (justo debajo de 3:1) |
-| `#B06A4E` | **4.71:1** | **3.40:1** | **Pasa los dos** |
+| `#8F4A33` | 3.05:1 | 2.77:1 | Falla en `--bg-2` |
+| `#A55B40` | 3.98:1 | 3.61:1 | Pasa los dos (corregido 2026-11-28; antes decía 2.92:1 y falla) |
+| `#B06A4E` | **4.79:1** | **4.35:1** | **Pasa los dos** |
 
-**Decisión:** `#B06A4E` entra al contrato como `--border-control`, único valor que pasa 3:1 en ambos fondos.
+**Corrección 2026-11-28:** la tabla se recalculó con la fórmula de contraste WCAG 2; los valores anteriores eran 3.12/2.25, 4.05/2.92 y 4.71/3.40. Con los valores corregidos, `#A55B40` también pasa 3:1 en ambos fondos, así que `#B06A4E` deja de ser el único que pasa. La decisión se mantiene.
+
+**Decisión:** `#B06A4E` entra al contrato como `--border-control`, el de mayor contraste de los dos valores que pasan 3:1 en ambos fondos (corregido 2026-11-28, antes decía "único valor que pasa"; ver corrección arriba).
 
 ### Qué implica
 
