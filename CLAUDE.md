@@ -59,7 +59,7 @@ Este repo alimenta un bundle `_ds/…` que los Design Components del proyecto de
 
 ### Piezas para copiar/pegar fuera del repo (firmas de correo, etc.)
 
-Una pieza pensada para seleccionarse y pegarse en un destino externo (cliente de correo, editor de terceros) nunca puede referenciar una imagen por ruta relativa al repo (`assets/isotipo-dark.svg`): el destino no tiene acceso al sistema de archivos local y la imagen sale rota, aunque se vea bien en la vista previa del navegador. Usar una URL pública absoluta (este repo es público en GitHub: `https://cdn.jsdelivr.net/gh/diegomaury/dm_designsystem@main/<ruta>`) y PNG en vez de SVG — el soporte de SVG en clientes de correo como Outlook es pobre o nulo. `Firma de Correo.html` referencia así `assets/logo-pack/png/isotipo-{dark,light}-600px.png`.
+Una pieza pensada para seleccionarse y pegarse en un destino externo (cliente de correo, editor de terceros) nunca puede referenciar una imagen por ruta relativa al repo (`assets/isotipo-dark.svg`): el destino no tiene acceso al sistema de archivos local y la imagen sale rota, aunque se vea bien en la vista previa del navegador. Usar una URL pública absoluta (este repo es público en GitHub: `https://cdn.jsdelivr.net/gh/diegomaury/dm_designsystem@<commit-sha>/<ruta>`) y PNG en vez de SVG — el soporte de SVG en clientes de correo como Outlook es pobre o nulo. La URL se fija a un SHA de commit, nunca a `@main`: una pieza ya pegada en un destino externo no se re-pega, y `@main` la rompería si el archivo se mueve o renombra. `Firma de Correo.html` referencia así `assets/logo-pack/png/isotipo-{dark,light}-600px.png`; si el PNG cambia, actualizar el SHA y avisar que hay que volver a pegar la firma.
 
 ## Regla del logotipo (obligatoria)
 
